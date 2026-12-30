@@ -153,7 +153,7 @@ The test program compares the results of both algorithms to verify correctness.
 
 ## 🎯 Learning Outcomes
 
-Through this project, we aim to understand:
+Through this project, we aim to understand :
 
 - Divide and Conquer design strategy.
 - Recursive algorithm implementation.
