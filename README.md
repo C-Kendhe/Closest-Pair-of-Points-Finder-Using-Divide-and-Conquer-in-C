@@ -147,7 +147,8 @@ The test program compares the results of both algorithms to verify correctness.
 
 ## 🖥️ Application Preview
 
-<img width="1081" height="603" alt="image" src="https://github.com/user-attachments/assets/b7bf1fd8-2de9-433e-be53-c44a97978dfc" />
+<img width="1447" height="847" alt="image" src="https://github.com/user-attachments/assets/64c9640f-460f-4140-8ad4-2354c0d40d96" />
+
 
 
 ## 🔮 Future Improvements
