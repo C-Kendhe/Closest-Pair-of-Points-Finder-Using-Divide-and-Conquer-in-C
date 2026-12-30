@@ -151,15 +151,6 @@ The test program compares the results of both algorithms to verify correctness.
 
 
 
-## 🔮 Future Improvements
-
-- Visualize the recursive Divide and Conquer process.
-- Display the dividing line and strip during execution.
-- Add the number of comparisons and recursive calls.
-- Implement performance graphs for different input sizes.
-- Add adjustable animation speed.
-- Support larger datasets and additional visualization options.
-
 ## 🎯 Learning Outcomes
 
 Through this project, we aim to understand:
