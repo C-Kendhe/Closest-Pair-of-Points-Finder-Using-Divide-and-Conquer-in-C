@@ -145,7 +145,7 @@ closest_pair_tests.exe
 
 The test program compares the results of both algorithms to verify correctness.
 
-## 🖥️ Application Preview
+## 🖥️ Application Preview: 
 
 <img width="1447" height="847" alt="image" src="https://github.com/user-attachments/assets/64c9640f-460f-4140-8ad4-2354c0d40d96" />
 
