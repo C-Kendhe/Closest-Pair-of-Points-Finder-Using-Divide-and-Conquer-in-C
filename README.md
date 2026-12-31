@@ -164,7 +164,7 @@ Through this project, we aim to understand :
 - Performance comparison between algorithms.
 - C programming and Windows GUI development.
 
-## 👨‍💻 Contributors : 
+## 👨‍💻 Contributors 
 
 Developed as a **Design and Analysis of Algorithms (DAA) Mini Project** for SY B.Tech Computer Science and Engineering.
 
