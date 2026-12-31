@@ -7,7 +7,7 @@ A C-based graphical application that finds the closest pair of points in a 2D pl
 
 ---
 
-## 📌 Project Overview
+## 📌 Project Overview 
 
 The Closest Pair of Points problem is a fundamental problem in Computational Geometry.
 
