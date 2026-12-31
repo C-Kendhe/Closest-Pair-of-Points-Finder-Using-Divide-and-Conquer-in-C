@@ -20,7 +20,7 @@ This project implements two approaches to solve the problem:
 
 The application provides a graphical interface where users can generate random points, manually add points, execute algorithms, and compare their performance.
 
-## ✨ Features
+## ✨ Features 
 
 - **Interactive 2D Canvas:** Add points manually by clicking on the drawing area.
 - **Random Point Generation:** Generate up to 1,000 random points.
