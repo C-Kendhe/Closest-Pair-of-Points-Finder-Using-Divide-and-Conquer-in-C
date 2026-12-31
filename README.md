@@ -170,6 +170,6 @@ Developed as a **Design and Analysis of Algorithms (DAA) Mini Project** for SY B
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+If you like this project, consider giving it a ⭐ 
 
 **Built with C | Powered by Divide and Conquer | Focused on Algorithmic Efficiency**
